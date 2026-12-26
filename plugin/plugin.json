@@ -1,0 +1,12 @@
+{
+  "name": "prompt-lens",
+  "displayName": "语镜 · Prompt Lens",
+  "description": "语镜 (Prompt Lens)：可视化提示词扩写与交互式专业术语工作台。将简短想法扩写为带高杠杆色块的提示词，点选菜单或自定义替换术语，支持常驻三态一致性润色与液态玻璃桌面伴随端。",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开语镜（Prompt Lens），帮我可视化润色提示词",
+    "用语镜扩写这段生图提示词：白袍大侠在竹林舞剑",
+    "用语镜扩写一个生产级用户登录注册接口需求"
+  ]
+}

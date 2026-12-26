@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "prompt-lens": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/server.cjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "env": {
+        "PROMPT_LENS_APP_HTML": "${PLUGIN_ROOT}/dist/app.html"
+      }
+    }
+  }
+}
