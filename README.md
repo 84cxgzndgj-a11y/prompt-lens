@@ -4,10 +4,19 @@
   <p><strong>把黑盒扩写变成可视化透镜，让专业术语变成触手可及的选择题。</strong></p>
   <p>
     <img src="https://img.shields.io/badge/MCP%20App-Antigravity-2563EB?style=flat-square" alt="Antigravity MCP App" />
-    <img src="https://img.shields.io/badge/Desktop-Windows%20Liquid%20Glass-7C3AED?style=flat-square" alt="Windows Liquid Glass Companion" />
+    <img src="https://img.shields.io/badge/Companion-Antigravity%20%26%20Codex-7C3AED?style=flat-square" alt="Antigravity and Codex Companion" />
     <img src="https://img.shields.io/badge/Node.js-%3E%3D20-059669?style=flat-square" alt="Node.js >= 20" />
     <img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT License" />
   </p>
+</div>
+
+---
+
+## 效果演示
+
+<div align="center">
+  <img src="./docs/demo-liquid-glass.gif" width="760" alt="语镜 · 液态玻璃展开、术语替换与一致性润色演示" />
+  <p><em>Antigravity 伴随演示：<code>Alt+E</code> 捕获草稿 → 液态玻璃连续拉伸展开 → 点选替换术语 → 手动一致性润色 → 一键回填输入框</em></p>
 </div>
 
 ---
@@ -28,7 +37,7 @@ AI 时代，写提示词的能力直接拉开了产出质量的差距。但把�
 
 ### 1. 双端形态，一套内核
 - **Antigravity 原生 MCP App 插件**（`aux_pane` 侧边面板 + `global` 侧栏）：零外部依赖单文件 HTML，遵循宿主明暗主题与 CSP 规范，支持 **挂载上下文胶囊**（`updateModelContext`）与 **直接发送到对话**（`sendMessage`）。
-- **Windows 液态玻璃桌面伴随端**（Electron + 原生 C# Win32 桥）：真正贴在原生输入框右下角，支持智能感知并伴随 **Antigravity、Codex、ChatGPT、Cursor、VS Code**（多屏 DPI 自动适配）。
+- **Windows 液态玻璃桌面伴随端（已原生支持 Antigravity & Codex）**（Electron + 原生 C# Win32 桥）：无需安装宿主内部插件，自动停靠在 **Antigravity、Codex、ChatGPT、Cursor、VS Code** 原生输入框右下角（多屏 DPI 自动适配），支持 `Alt+E` 热键接管、一键回填与切换窗口自动清空。
 
 ### 2. Apple Liquid Glass 动效质感
 - 单一连续玻璃容器：胶囊 → 工作台使用**非对称变速弹簧**连续液态拉伸（展开时宽度先弹射、高度粘稠滞后拉起；收起时反向吸附）。
@@ -54,9 +63,13 @@ AI 时代，写提示词的能力直接拉开了产出质量的差距。但把�
 - 扩写并标注出：`[丁达尔效应碎光]`、`[轮廓光]`、`[次表面散射]`、`[伦勃朗式布光]`、`[低机位广角构图]`、`[动态模糊残影]`、`[电影级胶片颗粒]`
 - 点击 `[伦勃朗式布光]`，即可在 **蝴蝶光 / 分割光 / 环形光 / 高调柔光 / 低调硬光 / 青橙双色布光** 间切换，或自行输入任意表达。
 
-**编程场景** —— 输入：`帮我做一个用户登录注册接口`
+**编程场景（Codex 伴随 + 自动一致性润色）** —— 输入：`帮我做一个用户登录注册接口`
 - 扩写并标注出：`[JWT 双 Token 鉴权]`、`[Argon2id 密码哈希]`、`[滑动窗口限流]`、`[Zod 入参校验]`、`[统一错误码规范]`
-- 点击任意色块即可切换技术选型（如 Session Cookie / Passkey / bcrypt / 令牌桶 / Valibot / RFC 9457）。
+- 点击任意色块即可切换技术选型（如 Session Cookie / Passkey / bcrypt / 令牌桶 / Valibot / RFC 9457）。开启「始终开启」后，将 `JWT 双 Token 鉴权` 切换为 `Passkey / WebAuthn 无密码登录`，衔接语会自动微调为「并兼容可选的」。
+
+<div align="center">
+  <img src="./docs/demo-coding.gif" width="760" alt="语镜 · Codex 伴随编程架构与自动一致性润色演示" />
+</div>
 
 ---
 
@@ -145,10 +158,10 @@ prompt-lens/
 
 ## Roadmap
 - [x] Antigravity MCP App 原生侧栏与全局视图插件
-- [x] Windows 液态玻璃桌面伴随端（智能停靠 Antigravity / Codex / ChatGPT / Cursor / VS Code）
+- [x] **Antigravity & Codex 等多 Agent 桌面液态玻璃伴随端支持**（自动跟位停靠 Antigravity / Codex / ChatGPT / Cursor / VS Code）
 - [x] `Alt+E` 热键接管、自动回填与三态「一致性润色」
 - [x] 切换窗口/会话自动清空、点击外部自动收起
-- [ ] Codex App 原生 MCP / 插件面板打包适配
+- [ ] Codex 内部原生侧栏插件形态（可选；当前桌面液态玻璃伴随端已完整支持 Codex）
 - [ ] 自定义术语词库与常用提示词历史
 - [ ] macOS 桌面伴随端支持
 
