@@ -15,6 +15,19 @@
 ## 效果演示
 
 <div align="center">
+  <a href="https://github.com/84cxgzndgj-a11y/prompt-lens/releases/tag/v0.1.0">
+    <img src="./docs/promo-cover.jpg" width="760" alt="语镜 · Prompt Lens 60 秒官方宣传片（1080p 60fps 含原创配乐）" />
+  </a>
+  <p>
+    <a href="https://github.com/84cxgzndgj-a11y/prompt-lens/releases/download/v0.1.0/prompt-lens-launch-60s.mp4"><strong>🎬 下载 60 秒官方宣传片（1080p 60fps 含配乐）</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/84cxgzndgj-a11y/prompt-lens/releases/download/v0.1.0/prompt-lens-preview-6s.mp4">⚡ 6 秒核心交互预览</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/84cxgzndgj-a11y/prompt-lens/releases/tag/v0.1.0">📦 Release 发布页</a>
+  </p>
+</div>
+
+<div align="center">
   <img src="./docs/demo-liquid-glass.gif" width="760" alt="语镜 · 液态玻璃展开、术语替换与一致性润色演示" />
   <p><em>Antigravity 伴随演示：<code>Alt+E</code> 捕获草稿 → 液态玻璃连续拉伸展开 → 点选替换术语 → 手动一致性润色 → 一键回填输入框</em></p>
 </div>
